@@ -1,0 +1,34 @@
+---
+title: "Learning about Quarto"
+author: Joseph Wonsil
+format:
+  html:
+    toc: true
+    toc-depth: 3
+  pdf: 
+    toc: true
+    toc-depth: 3
+execute: 
+  echo: true
+bibliography: citations.bib
+---
+
+## Quarto
+
+Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>. As these authors say, @ahmad2007k. 
+
+### Sub-header three deep
+
+![Banff Research Station](banff.png){#fig-birs width=50%}
+
+Here is a picture of Banff Research Station @fig-birs
+
+#### Even go four deep
+
+More content
+
+```{r}
+
+foo <- 5
+```
+{{< include _tables.qmd >}}

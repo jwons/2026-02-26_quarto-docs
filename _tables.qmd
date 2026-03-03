@@ -1,0 +1,19 @@
+---
+title: "Analysis of Student Data"
+format
+  html:
+    toc: true
+--
+
+#Introduction
+
+In this report, we analyze the dataset. As we can see in @fig-scatterplot, the trend is clearly increasing. 
+
+![A beautiful picture](banff.png){#fig-scatterplot width=50%}
+
+```{r}
+#| echo false
+mean_age <- 25.4
+```
+
+The average age in the dataset is `mean_age` years old.
